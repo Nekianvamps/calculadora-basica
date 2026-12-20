@@ -11,4 +11,4 @@
 4. Ejecutar el programa.
 
 ## Estado
-Proyecto académico de fundamentos de programación.
+Proyecto académico de fundamentos de programación terminado backend.
